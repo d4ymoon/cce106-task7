@@ -26,7 +26,7 @@ class _SocialmediaState extends State<Socialmedia> {
     return Scaffold(
       appBar: AppBar(
         title: const Text(
-          'Damondamon Task 6'), 
+          'Damondamon Task 7'), 
         leading: IconButton(onPressed: () {
           Navigator.pop(context);
         }, icon: Icon(Icons.arrow_back),

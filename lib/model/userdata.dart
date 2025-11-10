@@ -17,6 +17,20 @@ class Userdata {
       numcomments: '24',
       numshare: '5',
       isLiked: false,
+      comments: [
+        Usercomment(commenterImg: 'assets/profilepic.png', 
+                    commenterName: "Jane Smith", 
+                    commenterTime: "6 hours ago", 
+                    commenterContent: "Wow beautiful"),
+        Usercomment(commenterImg: 'assets/obama.jpg', 
+                    commenterName: "Barrack Obama", 
+                    commenterTime: "6 hours ago", 
+                    commenterContent: "Very Beautiful"),
+        Usercomment(commenterImg: 'assets/juan.png', 
+                    commenterName: "juan", 
+                    commenterTime: "6 hours ago", 
+                    commenterContent: "juan"),
+      ],
     ),
 
     Userpost(
@@ -28,6 +42,20 @@ class Userdata {
       numcomments: '24',
       numshare: '5',
       isLiked: false,
+      comments: [
+        Usercomment(commenterImg: 'assets/profilepic.png', 
+                    commenterName: "Jane Smith", 
+                    commenterTime: "6 hours ago", 
+                    commenterContent: "Wow beautiful"),
+        Usercomment(commenterImg: 'assets/obama.jpg', 
+                    commenterName: "Barrack Obama", 
+                    commenterTime: "6 hours ago", 
+                    commenterContent: "Very Beautiful"),
+        Usercomment(commenterImg: 'assets/juan.png', 
+                    commenterName: "juan", 
+                    commenterTime: "6 hours ago", 
+                    commenterContent: "juan"),
+      ],
     ),
 
     Userpost(
@@ -39,6 +67,20 @@ class Userdata {
       numcomments: '30',
       numshare: '20',
       isLiked: true,
+      comments: [
+        Usercomment(commenterImg: 'assets/profilepic.png', 
+                    commenterName: "Jane Smith", 
+                    commenterTime: "6 hours ago", 
+                    commenterContent: "Wow beautiful"),
+        Usercomment(commenterImg: 'assets/obama.jpg', 
+                    commenterName: "Barrack Obama", 
+                    commenterTime: "6 hours ago", 
+                    commenterContent: "Very Beautiful"),
+        Usercomment(commenterImg: 'assets/juan.png', 
+                    commenterName: "juan", 
+                    commenterTime: "6 hours ago", 
+                    commenterContent: "juan"),
+      ],
     ),
 
     Userpost(
@@ -50,6 +92,20 @@ class Userdata {
       numcomments: '24',
       numshare: '5',
       isLiked: true,
+      comments: [
+        Usercomment(commenterImg: 'assets/profilepic.png', 
+                    commenterName: "Jane Smith", 
+                    commenterTime: "6 hours ago", 
+                    commenterContent: "Wow beautiful"),
+        Usercomment(commenterImg: 'assets/obama.jpg', 
+                    commenterName: "Barrack Obama", 
+                    commenterTime: "6 hours ago", 
+                    commenterContent: "Very Beautiful"),
+        Usercomment(commenterImg: 'assets/juan.png', 
+                    commenterName: "juan", 
+                    commenterTime: "6 hours ago", 
+                    commenterContent: "juan"),
+      ],
     ),   
   ];
   List<Friend> friendlist = [
@@ -63,20 +119,7 @@ class Userdata {
     Friend(img: 'assets/jerma.jpg', name: 'Jerma'),
   ];
 
-  List <Usercomment> commentList = [
-     Usercomment(commenterImg: 'assets/profilepic.png', 
-                commenterName: "Jane Smith", 
-                commenterTime: "6 hours ago", 
-                commenterContent: "Wow beautiful"),
-    Usercomment(commenterImg: 'assets/obama.jpg', 
-                commenterName: "Barrack Obama", 
-                commenterTime: "6 hours ago", 
-                commenterContent: "Very Beautiful"),
-    Usercomment(commenterImg: 'assets/juan.png', 
-                commenterName: "juan", 
-                commenterTime: "6 hours ago", 
-                commenterContent: "juan"),
-  ];
+  
 
   Account myuserAccount = Account(
     name: 'Dave Damondamon', 

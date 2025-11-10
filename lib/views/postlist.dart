@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_application_4/model/userdata.dart';
 import 'package:flutter_application_4/model/userpost.dart';
 import 'package:flutter_application_4/views/profile.view.dart';
+import 'package:flutter_application_4/views/commentsview.dart';
 
 class Postlist extends StatefulWidget {
   const Postlist({super.key, required this.userdata});
@@ -19,7 +20,28 @@ class _PostlistState extends State<Postlist> {
     Navigator.of(context).push(MaterialPageRoute(builder: (context) => page));
   }
 
-  Widget buttons(Userpost userpost) => Row(
+  void _openComments(Userpost userpost) {
+    Navigator.of(context).push(MaterialPageRoute(
+      builder: (context) => CommentsView(
+        userpost: userpost,
+        onCommentsUpdated: (updatedPost) {
+          setState(() {
+            // Find and update the post in the list
+            final index = widget.userdata.userList.indexWhere(
+              (post) => post.username == userpost.username && 
+                       post.postcontent == userpost.postcontent
+            );
+            if (index != -1) {
+              widget.userdata.userList[index] = updatedPost;
+            }
+          });
+        },
+      ),
+    ));
+  }
+
+
+    Widget buttons(Userpost userpost) => Row(
     mainAxisAlignment: MainAxisAlignment.spaceEvenly,
     children: [
       TextButton.icon(
@@ -28,7 +50,7 @@ class _PostlistState extends State<Postlist> {
         ),
         onPressed: () {
           setState(() {
-            userpost.isLiked = (userpost.isLiked) ? false : true;
+            userpost.isLiked = !userpost.isLiked;
           });
         },
         icon: const Icon(Icons.thumb_up),
@@ -36,7 +58,9 @@ class _PostlistState extends State<Postlist> {
       ),
       TextButton.icon(
         style: TextButton.styleFrom(foregroundColor: Colors.grey),
-        onPressed: () {},
+        onPressed: () {
+          _openComments(userpost);
+        },
         icon: const Icon(Icons.message),
         label: const Text('Comment'),
       ),
@@ -114,12 +138,11 @@ class _PostlistState extends State<Postlist> {
     ],
   );
 
-  @override
+ @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
       scrollDirection: Axis.vertical,
-      child: ListView(
-        shrinkWrap: true,
+      child: Column(
         children: widget.userdata.userList.map((userpost) {
           return InkWell(
             onTap: () {

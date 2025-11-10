@@ -1,3 +1,5 @@
+import 'package:flutter_application_4/model/usercomment.dart';
+
 class Userpost {
   final String userimg;
   final String username;
@@ -7,6 +9,7 @@ class Userpost {
   final String numcomments;
   final String numshare;
   bool isLiked;
+  List<Usercomment> comments;
 
 
   Userpost({
@@ -18,5 +21,6 @@ class Userpost {
     required this.numcomments,
     required this.numshare,
     required this.isLiked,
+    this.comments = const [],
   });
 }
