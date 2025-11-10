@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_application_4/model/usercomment.dart';
 import 'package:flutter_application_4/model/userdata.dart';
 import 'package:flutter_application_4/model/userpost.dart';
-import 'package:flutter_application_4/views/commentsview.dart'; // Add this import
+import 'package:flutter_application_4/views/commentsview.dart';
 
 class ProfileView extends StatefulWidget {
   ProfileView({super.key, required this.userpost});

@@ -26,7 +26,6 @@ class _PostlistState extends State<Postlist> {
         userpost: userpost,
         onCommentsUpdated: (updatedPost) {
           setState(() {
-            // Find and update the post in the list
             final index = widget.userdata.userList.indexWhere(
               (post) => post.username == userpost.username && 
                        post.postcontent == userpost.postcontent

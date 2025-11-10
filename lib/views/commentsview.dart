@@ -39,7 +39,6 @@ class _CommentsViewState extends State<CommentsView> {
         );
       });
 
-      // Update the post with new comments
       final updatedPost = Userpost(
         userimg: widget.userpost.userimg,
         username: widget.userpost.username,
